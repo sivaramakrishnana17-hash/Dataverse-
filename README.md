@@ -141,8 +141,10 @@ All generated files are saved in the `civicline_outputs/` directory.
   ------------------------------------------ -----------------------------------
   `data_quality.csv`                         Missing-value counts and
                                              percentages for each column
+  csv file link: https://drive.google.com/file/d/1efu4Fd3Kl4Vw8lhUjAwTT8_7TfGxZCyc/view?usp=sharing
 
   `status_counts_raw.csv`                    Raw row counts by status
+  csv file link: https://drive.google.com/file/d/1mJtATJgB7sW9T6ccZi6kR1O22nAcqFJE/view?usp=sharing
 
   `validation_checks.csv`                    Results of the script's validation
                                              checks
