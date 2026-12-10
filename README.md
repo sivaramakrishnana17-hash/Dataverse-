@@ -148,43 +148,45 @@ All generated files are saved in the `civicline_outputs/` directory.
 
   `validation_checks.csv`                    Results of the script's validation
                                              checks
-
+  csv file link: https://drive.google.com/file/d/1KnuYc8ok_wGrQP5ETlr7aYxZxYxP0Dbn/view?usp=sharing
   `agency_performance.csv`                   Weighted request and closure
                                              metrics by agency
-
+  csv file link: https://drive.google.com/file/d/1DirLY2Di3O-9sg6jYHXIXqunjsYOMXHg/view?usp=sharing
   `borough_performance.csv`                  Weighted request and closure
                                              metrics by borough
-
+  csv file link: https://drive.google.com/file/d/10eOZG_8fKhsXzdFlluYbV54IDhNKMMnA/view?usp=sharing
   `complaint_performance.csv`                Metrics by complaint type (minimum
                                              weighted volume: 500)
-
+  csv file link: https://drive.google.com/file/d/1EvfNSP08mKDahB2fx_sapCkzBxai0vUw/view?usp=sharing
   `channel_performance.csv`                  Metrics by reporting channel
-
+  csv file link: https://drive.google.com/file/d/1o36txayxRT7NPlItMswbTufeiWg81neO/view?usp=sharing
   `borough_channel_performance.csv`          Metrics by borough and channel
                                              (minimum weighted volume: 100)
-
+  csv file link: https://drive.google.com/file/d/1ESUzMx1kekIwM57mSjV8dvLagcW1fZGR/view?usp=sharing
   `agency_complaint_performance.csv`         Metrics by agency and complaint
                                              type (minimum weighted volume: 500)
-
+  csv file link: https://drive.google.com/file/d/1FPlonRicB-1MGw_dR5uxG0XjKpEhNPYB/view?usp=sharing
   `community_board_performance.csv`          Metrics by community board (minimum
                                              weighted volume: 500)
-
+  csv file link: https://drive.google.com/file/d/1KcVR5qhFAvog20YXvE6SPSkviVOi4NXH/view?usp=sharing
   `zip_performance.csv`                      Metrics by ZIP code (minimum
                                              weighted volume: 500)
-
+  csv file link: https://drive.google.com/file/d/1r7U8iTiTOdnfrzuY4EGTuXrnpGV3fU3u/view?usp=sharing
   `status_weighted_distribution.csv`         Weighted request distribution by
                                              status
-
+  csv file link: https://drive.google.com/file/d/1o9w8pnvvrryMZDX0FqMv8hnvq0_fKHc5/view?usp=sharing
   `daily_request_trend.csv`                  Raw and weighted request counts by
                                              creation date
-
+  csv file link: https://drive.google.com/file/d/1JN-NIz7hQzSuCEGy3Cv1dVJse3ZsVLpL/view?usp=sharing
   `high_volume_low_closure_complaints.csv`   Complaint types meeting the
                                              script's high-volume and
                                              low-closure quartile criteria
-
+  csv file link: https://drive.google.com/file/d/1VOcIYQ80Ahu0iiEUBmUdzfZeg-0zNkJD/view?usp=sharing
   `borough_pressure_points.csv`              Borough metrics sorted by weighted
                                              request volume and median
                                              resolution hours
+  csv file link: https://drive.google.com/file/d/1m_37hFbUqmakITOj7-1_dQhCj8rMkr2R/view?usp=sharing
+  
   ------------------------------------------------------------------------------
 
 Grouped performance reports include raw row counts, weighted requests,
@@ -198,19 +200,21 @@ rate, and mean/median resolution hours where available.
   ----------------------------------- -----------------------------------
   `top_complaints_volume.png`         Top complaint types by estimated
                                       weighted request volume
-
+  png link: https://drive.google.com/file/d/1gPUoUTFyEQn7A6wy_QD8qLCMnuZVBOhY/view?usp=sharing
   `agency_closure_rate.png`           Agency weighted closure rates
-
+  png link: https://drive.google.com/file/d/1pspPmnTACTU_hSR1AeLb5MLHcafv0Zf8/view?usp=sharing
   `borough_median_resolution.png`     Median resolution hours by borough
                                       for closed requests
-
+  png link: https://drive.google.com/file/d/1yUJhLtD0V9RXUuL_Im5NXbR4-aPkV9TY/view?usp=sharing
   `channel_volume.png`                Estimated request volume by
                                       reporting channel
-
+  png link: https://drive.google.com/file/d/1Zjzr02CZhZEGqwdLOiJ7msUB9AuTd2bZ/view?usp=sharing
   `complaint_volume_vs_closure.png`   Complaint volume versus weighted
                                       closure rate
-
+  png link: https://drive.google.com/file/d/1CTcgSqtXhDSJtATBt4tuF18IwCMTgRpf/view?usp=sharing
   `daily_request_trend.png`           Daily weighted request intake trend
+  png link: https://drive.google.com/file/d/136E0ekQVKTSPGiDdfPdHp6p_yZR-FQTc/view?usp=sharing
+  
   -----------------------------------------------------------------------
 
 ## Notes and limitations
